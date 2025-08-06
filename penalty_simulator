@@ -1,0 +1,28 @@
+import random
+
+score = 0
+options = ["left" , "right" , "centre"]
+
+print ("welcome to penalty shootout simulator")
+print ("choose your shot direction . left, right or centre/n")
+
+for i in range (1,10):
+    print(f"round {i}")
+    player_choice = input("your shot: ").lower()
+
+    if player_choice not in options:
+        print("invald shot or direction")
+        continue
+
+    keeper_choice = random.choice(options)
+    print(f"goalkeeper dives to the {keeper_choice}")
+
+    if player_choice == keeper_choice:
+      print("saved by the keeper")
+
+    else:
+       print("goal")
+       score += 1
+
+print("game over")
+print(f"your final score is: {score}\10")
